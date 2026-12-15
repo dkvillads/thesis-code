@@ -11,10 +11,10 @@ Section 1 - Motivation for rough volatility
 
 Section 5 - Empirical section
 
-->
+-> Section 5.1: model_hedge_5.1.ipynb
 
-->
+-> Section 5.2: deep_hedging_vs_model_hedge.ipynb
 
-->
+-> Section 5.3: frnn_tuning.ipynb
 
-->
+-> Section 5.4: shared_fRNN.ipynb
