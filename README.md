@@ -11,6 +11,8 @@ Section 2 - Motivation for rough volatility
 
 -> Section 2.3 Data: oxfordman_filtered.csv
 
+-> Section 2.4: heston_roughness_experiment_final.ipynb
+
 Section 5 - Empirical section
 
 -> Section 5.1: model_hedge_5.1.ipynb
