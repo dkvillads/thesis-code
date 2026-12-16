@@ -7,7 +7,9 @@ Section 2 - Motivation for rough volatility
 
 -> Section 2.2: heston_IV_surface.ipynb
 
-->
+-> Section 2.3: hurst_parameter_estimation_10_indices_final.ipynb
+
+-> Section 2.3 Data: oxfordman_filtered.csv
 
 Section 5 - Empirical section
 
