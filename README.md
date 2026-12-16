@@ -1,5 +1,5 @@
 # thesis-code
-This has my code used for my thesis
+This has my code and data used for my thesis
 
 The scripts are used for the following sections in my thesis:
 
