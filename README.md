@@ -13,6 +13,10 @@ Section 2 - Motivation for rough volatility
 
 -> Section 2.4: heston_roughness_experiment_final.ipynb
 
+Section 3 - rBergomi model theory and simulation
+
+Section 3.1: hurst_comparison_plot.ipynb
+
 Section 5 - Empirical section
 
 -> Section 5.1: model_hedge_5.1.ipynb
