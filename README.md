@@ -1,7 +1,7 @@
 # thesis-code
 This has my code and data used for my thesis
 
-The scripts are used for the following sections in my thesis:
+They are used for the following sections in my thesis:
 
 Section 2 - Motivation for rough volatility
 
@@ -21,7 +21,7 @@ Section 3.4: rBergomi_paths_slow_Cholesky.ipynb
 
 Section 3.4: rBergomi_paths_hybrid_fft.ipynb
 
-Section 3.5: 
+Section 3.5: rBergomi_IV_surface.ipynb
 
 Section 5 - Empirical section
 
