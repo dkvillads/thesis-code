@@ -17,6 +17,12 @@ Section 3 - rBergomi model theory and simulation
 
 Section 3.1: hurst_comparison_plot.ipynb
 
+Section 3.4: rBergomi_paths_slow_Cholesky.ipynb
+
+Section 3.4: rBergomi_paths_hybrid_fft.ipynb
+
+Section 3.5: 
+
 Section 5 - Empirical section
 
 -> Section 5.1: model_hedge_5.1.ipynb
